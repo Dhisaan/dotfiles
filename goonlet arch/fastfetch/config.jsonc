@@ -1,0 +1,23 @@
+{
+  "logo": {
+    "source": "arch3",	
+    "padding": {
+      "top": 2,
+      "left": 2,
+    },
+  },
+
+
+
+  "display": {
+    "key": {
+      "width": 1,
+    }
+  },
+
+  "modules": [
+    "title", "separator", "os", "host", "kernel",
+    "packages", "shell", "display", "de", "wm", "wmtheme", "font", "cursor", "terminal",
+    "terminalfont", "cpu", "gpu", "memory", "disk", "poweradapter", "localip", "break"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+
+  "modules-left": ["custom/launcher", "mango/workspaces","custom/jee-countdown"],
+  "modules-center": ["clock"],
+  "modules-right": [
+    "custom/media-title",
+    "custom/media-prev",
+    "custom/media-toggle",
+    "custom/media-next",
+    "cpu",
+    "memory",
+    "network",
+    "pulseaudio",
+    "tray",
+    "custom/power"
+  ],
+
+  "custom/launcher": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "rofi -show drun"
+  },
+
+  "mango/workspaces": {
+    "format": "{index}",
+    "on-click": "activate",
+    "sort-by-number": true
+  },
+
+  "clock": {
+    "format": " {:%I:%M %p}",
+    "tooltip": true
+  },
+
+  "custom/media-title": {
+    "exec": "~/.config/waybar/media-title.sh",
+    "format": "{}",
+    "tooltip": true
+  },
+
+  "custom/media-prev": {
+    "format": "󰒮",
+    "on-click": "playerctl previous",
+    "tooltip": false
+  },
+
+  "custom/media-toggle": {
+    "exec": "playerctl status 2>/dev/null | sed 's/Playing/󰏤/;s/Paused/󰐊/' || echo '󰐊'",
+    "interval": 1,
+    "on-click": "playerctl play-pause",
+    "tooltip": false
+  },
+
+  "custom/media-next": {
+    "format": "󰒭",
+    "on-click": "playerctl next",
+    "tooltip": false
+  },
+
+  "cpu": {
+    "format": "CPU {usage}%"
+  },
+
+  "memory": {
+    "format": "RAM {percentage}%"
+  },
+
+  "network": {
+    "format": "{ifname}",
+    "format-wifi": "󰖩 {essid}",
+    "format-ethernet": "Connected",
+    "format-disconnected": "Offline",
+    "on-click": "~/.local/bin/wifi-menu"
+  },
+
+  "pulseaudio": {
+    "format": "󰕾 {volume}%",
+    "format-muted": "󰖁 MUTE",
+    "on-click": "pavucontrol"
+  },
+
+  "tray": {
+    "spacing": 6
+  },
+
+  "custom/power": {
+    "format": "⏻",
+    "on-click": "~/.local/bin/power-menu"
+  }
+}

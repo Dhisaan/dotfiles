@@ -1,0 +1,158 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #101010;
+    color: #e5e5e5;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+    margin: 0;
+    padding: 0 8px;
+}
+
+#workspaces button {
+    color: #777777;
+    background: transparent;
+    padding: 0 9px;
+}
+
+#workspaces button.active {
+    color: #101010;
+    background: #e5e5e5;
+}
+
+#workspaces button:hover {
+    color: white;
+    background: #333333;
+}
+
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio,
+#battery,
+#tray,
+#custom-launcher,
+#custom-power {
+    color: #dddddd;
+    background: transparent;
+    padding: 0 8px;
+}
+
+#custom-control {
+    margin-right: 24px;
+    padding-left: 8px;
+}
+
+#custom-media-prev,
+#custom-media-toggle,
+#custom-media,
+#custom-media-next,
+#custom-media-menu {
+    color: #dddddd;
+    background: transparent;
+    padding: 0 5px;
+}
+
+#custom-media {
+    color: #ffffff;
+    font-size: 11px;
+    padding: 0 6px;
+}
+
+#custom-media-prev:hover,
+#custom-media-toggle:hover,
+#custom-media-next:hover,
+#custom-media-menu:hover {
+    color: #ffffff;
+    background: #292929;
+}
+
+#custom-media-title {
+    color: #ffffff;
+    font-size: 11px;
+    padding: 0 5px;
+}
+
+#custom-media-prev,
+#custom-media-toggle,
+#custom-media-next {
+    color: #dddddd;
+    padding: 0 5px;
+    background: transparent;
+}
+
+
+#custom-media-next {
+    margin-right: 12px;
+    border-right: 1px solid #444444;
+    padding-right: 12px;
+}
+
+#custom-media-title {
+    margin-left: 12px;
+    border-left: 1px solid #444444;
+    padding-left: 12px;
+}
+
+#custom-media-title {
+    margin-left: 12px;
+    border-left: 1px solid #444444;
+    padding-left: 12px;
+}
+
+#custom-media-next {
+    margin-right: 12px;
+    border-right: 1px solid #444444;
+    padding-right: 12px;
+}
+
+#custom-media-title,
+#custom-media-prev,
+#custom-media-toggle,
+#custom-media-next {
+    color: #dddddd;
+    background: transparent;
+}
+
+#custom-media-prev,
+#custom-media-toggle,
+#custom-media-next {
+    padding: 0 5px;
+}
+
+#custom-media-prev:hover,
+#custom-media-toggle:hover,
+#custom-media-next:hover {
+    background: #292929;
+    color: #ffffff;
+}
+
+#custom-jee-countdown {
+    padding: 0 10px;
+    margin-left: 4px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+#custom-jee-countdown {
+    background: #1c1c1c;
+    color: #ffffff;
+    padding: 0 10px;
+    margin: 4px 5px;
+    border: 1px solid #333333;
+    border-radius: 3px;
+    font-weight: 600;
+}
+
