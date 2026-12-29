@@ -26,3 +26,28 @@ for event in dev.read_loop():
 
     ui.write_event(event)
     ui.syn()
+
+
+
+# STARTUP:
+# mkdir -p ~/.config/systemd/user
+# nano ~/.config/systemd/user/keybfix.service
+#
+# Paste:
+# [Unit]
+# Description=Keyboard Fix
+#
+# [Service]
+# ExecStart=/usr/bin/python3 /home/dhisaan/keybfix.py
+# Restart=always
+# RestartSec=2
+#
+# [Install]
+# WantedBy=default.target
+#
+# Enable:
+# systemctl --user daemon-reload
+# systemctl --user enable --now keybfix.service
+#
+# Check:
+# systemctl --user status keybfix.service
