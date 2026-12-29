@@ -1,0 +1,27 @@
+#!/bin/bash
+
+THEME="$HOME/.config/rofi/themes/gruvbox-dark.rasi"
+
+while true; do
+    nmcli device wifi rescan 2>/dev/null
+    sleep 2
+
+    mapfile -t NETWORKS < <(
+        nmcli --terse --escape yes --fields SSID,SIGNAL device wifi list |
+        awk -F: '$1 != "" {print $1 "  [" $2 "%]"}' |
+        sort -t '[' -k2 -rn
+    )
+
+    choice=$(printf '%s\n' "󰑐 Refresh networks" "${NETWORKS[@]}" |
+        rofi -dmenu -i -p "Wi-Fi" -theme "$THEME")
+
+    [ -z "$choice" ] && exit
+
+    if [[ "$choice" == *"Refresh networks"* ]]; then
+        continue
+    fi
+
+    SSID="${choice%  \[*}"
+
+    rioterm -e nmcli --ask device wifi connect "$SSID"
+done

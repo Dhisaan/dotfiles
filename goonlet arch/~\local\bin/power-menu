@@ -1,0 +1,13 @@
+#!/bin/bash
+
+choice=$(printf "Lock\nSuspend\nReboot\nShutdown\nCancel" |
+    rofi -dmenu -p "Power" -theme ~/.config/rofi/themes/gruvbox-dark.rasi)
+
+
+
+case "$choice" in
+    Lock) loginctl lock-session ;;
+    Suspend) systemctl suspend ;;
+    Reboot) systemctl reboot ;;
+    Shutdown) systemctl poweroff ;;
+esac
