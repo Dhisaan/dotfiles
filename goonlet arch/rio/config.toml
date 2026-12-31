@@ -4,8 +4,8 @@ confirm-before-quit = false
 opacity = 0.8
 
 [fonts]
-family = "JetBrainsMono Nerd Font"
-size = 11
+family = "Iosevka Nerd Font"
+size = 18
 
 [navigation]
 hide-if-single = true
