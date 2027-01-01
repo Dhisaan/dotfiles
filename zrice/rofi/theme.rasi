@@ -1,0 +1,65 @@
+* {
+    font: "Iosevka Nerd Font Bold 14";
+    background-color: #101119;
+    text-color: #a9b1d6;
+}
+
+window {
+    width: 420px;
+    background-color: #101119;
+    border: 1px;
+    border-color: #32344a;
+    padding: 8px;
+}
+
+mainbox {
+    background-color: #101119;
+    children: [ inputbar, listview ];
+    spacing: 6px;
+}
+
+inputbar {
+    background-color: #101119;
+    padding: 6px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: #ad8ee6;
+}
+
+entry {
+    text-color: #a9b1d6;
+}
+
+listview {
+    background-color: #101119;
+    lines: 8;
+    spacing: 2px;
+}
+
+element {
+    background-color: #101119;
+    padding: 5px;
+}
+
+element selected {
+    background-color: #32344a;
+    text-color: #0db9d7;
+}
+
+element-icon {
+    enabled: false;
+}
+window {
+    width: 450px;
+    padding: 6px;
+}
+
+* {
+    font: "Iosevka Nerd Font Bold 12";
+}
+
+element {
+    padding: 5px;
+}
